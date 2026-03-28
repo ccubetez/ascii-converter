@@ -1,0 +1,7 @@
+/Users/dodd/IdeaProjects/ascii-converter-web/src/main/java/com/asciiconverter/model/CharacterSet.java
+/Users/dodd/IdeaProjects/ascii-converter-web/src/main/java/com/asciiconverter/AsciiConverterApplication.java
+/Users/dodd/IdeaProjects/ascii-converter-web/src/main/java/com/asciiconverter/dto/ConversionResult.java
+/Users/dodd/IdeaProjects/ascii-converter-web/src/main/java/com/asciiconverter/dto/ConversionRequest.java
+/Users/dodd/IdeaProjects/ascii-converter-web/src/main/java/com/asciiconverter/service/AsciiConverterService.java
+/Users/dodd/IdeaProjects/ascii-converter-web/src/main/java/com/asciiconverter/model/GrayscaleMethod.java
+/Users/dodd/IdeaProjects/ascii-converter-web/src/main/java/com/asciiconverter/controller/AsciiConverterController.java

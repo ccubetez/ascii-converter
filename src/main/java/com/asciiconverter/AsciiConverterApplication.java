@@ -1,0 +1,11 @@
+package com.asciiconverter;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class AsciiConverterApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(AsciiConverterApplication.class, args);
+    }
+}
